@@ -1,0 +1,52 @@
+
+---
+
+# .gitignore (Terraform + Cloud + Mac optimized)
+
+Create a file named `.gitignore` in your project root and paste:
+
+```gitignore
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraform.lock.hcl
+
+# Terraform plan files
+*.tfplan
+
+# Sensitive files
+*.tfvars
+*.tfvars.json
+
+# MacOS
+.DS_Store
+
+# Logs
+*.log
+
+# IDE / Editors
+.vscode/
+.idea/
+
+# Environment files
+.env
+
+# AWS CLI credentials (safety)
+.aws/
+
+# Node (if ever added)
+node_modules/
+
+# Python (if ever added)
+__pycache__/
+*.pyc
+
+# Misc
+*.bak
+*.tmp
